@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Chord Kobold</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Chord Kobold">
+<meta name="theme-color" content="#14120d"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="kobold-180.png"><link rel="icon" href="kobold-180.png">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<main id="app">
+  <section class="tv" aria-label="Display">
+    <div class="glass"><canvas id="scene"></canvas>
+      <div class="lcd"><b id="chord" class="long">Chord Kobold</b><span id="sub"></span></div>
+      <div class="lcd right"><span id="tempo"></span><span id="linkline"></span></div>
+      <div id="solo" aria-label="Melody keys" hidden></div>
+      <div class="tvbs"><button id="btnLine" class="tvb" aria-pressed="false" aria-label="Draw the melody" hidden>Line</button><button id="btnBass" class="tvb" aria-pressed="false" hidden>Bass</button><button id="btnClick" class="tvb" aria-pressed="false" aria-label="Metronome">Click</button><button id="btnDrum" class="tvb" aria-pressed="false" aria-label="Drum pads">Drum</button><button id="btnSolo" class="tvb" aria-pressed="false">Solo</button></div>
+      <div id="toast" role="status"></div></div>
+  </section>
+  <section class="ctl">
+    <div class="keys-l">
+      <button id="btnPlay" class="cap sm" aria-label="Play progression"><svg viewBox="0 0 10 10"><path class="i-play" d="M2 1h2v1h2v1h2v1h1v2H8v1H6v1H4v1H2z"/><path class="i-stop" d="M2 2h6v6H2z"/></svg></button>
+      <button id="btnRec" class="cap sm rec" aria-label="Record progression"><svg viewBox="0 0 10 10"><path d="M3 1h4v1h1v1h1v4H8v1H7v1H3V8H2V7H1V3h1V2h1z"/></svg></button>
+      <button id="btnHold" class="cap sm txt" aria-pressed="false">Hold</button>
+    </div>
+    <div id="color"></div>
+    <div class="modbox"><div id="mod" role="slider" aria-label="Mod" aria-valuemin="0" aria-valuemax="127" aria-valuenow="0"><i></i></div><em>Mod</em></div>
+    <div class="keys-r"><button id="btnCatch" class="cap sm txt">Catch</button><button id="octUp" class="cap sm txt">Oct+</button><button id="octDn" class="cap sm txt">Oct-</button></div>
+  </section>
+  <nav class="bar" id="bar"></nav>
+  <section class="pads" id="pads" aria-label="Chord keys"></section>
+  <section class="pads dpads" id="drums" aria-label="Drum pads" hidden></section>
+  <div id="loop" aria-hidden="true" hidden><i></i></div>
+  <section class="panel" id="panel" hidden></section>
+  <button id="wake"><span>Tap to wake the kobold</span></button>
+</main>
+<script type="module" src="js/main.js"></script>
+</body></html>

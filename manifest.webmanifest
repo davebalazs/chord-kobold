@@ -1,0 +1,2 @@
+{ "name": "Chord Kobold", "short_name": "Chord Kobold", "display": "standalone", "orientation": "landscape", "background_color": "#14120d", "theme_color": "#14120d",
+  "icons": [{ "src": "kobold-180.png", "sizes": "180x180", "type": "image/png" }, { "src": "kobold-512.png", "sizes": "512x512", "type": "image/png" }] }
